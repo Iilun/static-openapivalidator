@@ -1,6 +1,6 @@
 package test_report
 
-import "static-openapivalidator/validator"
+import "github.com/Iilun/static-openapivalidator/validator"
 
 func addResultToArray(array []validator.TestResult, res validator.TestResult, config validator.Config) []validator.TestResult {
 	// Check if request is ignored

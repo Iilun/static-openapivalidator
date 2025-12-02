@@ -13,7 +13,7 @@ The goal here is to run the API test in a production-like environment, and then 
 ## Installation
 
 ```
-go install github.com/Iilun/static-openapivalidator
+go install github.com/Iilun/static-openapivalidator@latest
 ```
 
 ## Usage
