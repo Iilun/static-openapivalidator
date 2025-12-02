@@ -2,7 +2,7 @@ package reports
 
 import (
 	"errors"
-	"static-openapivalidator/validator"
+	"github.com/Iilun/static-openapivalidator/validator"
 )
 
 func GenerateReport(results []validator.ValidationResult) (Report, error) {

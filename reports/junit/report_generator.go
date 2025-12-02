@@ -4,11 +4,11 @@ import (
 	_ "embed"
 	"encoding/xml"
 	"fmt"
+	"github.com/Iilun/static-openapivalidator/logger"
+	"github.com/Iilun/static-openapivalidator/reports"
+	"github.com/Iilun/static-openapivalidator/validator"
 	junit_xml "github.com/jstemmer/go-junit-report/v2/junit"
 	"os"
-	"static-openapivalidator/logger"
-	"static-openapivalidator/reports"
-	"static-openapivalidator/validator"
 	"strings"
 )
 

@@ -3,9 +3,9 @@ package json
 import (
 	_ "embed"
 	"encoding/json"
+	"github.com/Iilun/static-openapivalidator/logger"
+	"github.com/Iilun/static-openapivalidator/reports"
 	"os"
-	"static-openapivalidator/logger"
-	"static-openapivalidator/reports"
 )
 
 func NewReporter(filePath string) Reporter {

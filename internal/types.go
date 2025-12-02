@@ -2,7 +2,7 @@ package internal
 
 import (
 	"context"
-	"static-openapivalidator/validator"
+	"github.com/Iilun/static-openapivalidator/validator"
 )
 
 type Params struct {

@@ -1,4 +1,4 @@
-module static-openapivalidator
+module github.com/Iilun/static-openapivalidator
 
 go 1.24
 

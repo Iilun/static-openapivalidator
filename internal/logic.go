@@ -3,19 +3,19 @@ package internal
 import (
 	"errors"
 	"fmt"
+	"github.com/Iilun/static-openapivalidator/logger"
+	test_report "github.com/Iilun/static-openapivalidator/parser"
+	"github.com/Iilun/static-openapivalidator/reports"
+	"github.com/Iilun/static-openapivalidator/reports/html"
+	"github.com/Iilun/static-openapivalidator/reports/json"
+	"github.com/Iilun/static-openapivalidator/reports/junit"
+	"github.com/Iilun/static-openapivalidator/validator"
 	"github.com/getkin/kin-openapi/openapi3"
 	"github.com/getkin/kin-openapi/routers/gorillamux"
 	struct_validator "github.com/go-playground/validator/v10"
 	"github.com/gobwas/glob"
 	"gopkg.in/yaml.v3"
 	"os"
-	"static-openapivalidator/logger"
-	test_report "static-openapivalidator/parser"
-	"static-openapivalidator/reports"
-	"static-openapivalidator/reports/html"
-	"static-openapivalidator/reports/json"
-	"static-openapivalidator/reports/junit"
-	"static-openapivalidator/validator"
 )
 
 func (params *Params) Execute() error {
